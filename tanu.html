@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Tanushri!</title>
+  <link rel="stylesheet" href="tanu.css" />
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="tanushri.mp3" type="audio/mpeg" />
+  </audio>
+  <div class="container">
+     <div class="balloons">🎈🎉🎂</div>
+    <h1>🎉 Happy Birthday Tanushri! 🎂</h1>
+     <p>Wishing you a day filled with love, laughter, and joy. 💖</p>
+    <img src="tanu.jpg" alt="Tanushri" class="profile-img" />
+  
+    <div class="buttons">
+      <button onclick="showSection('about')">About</button>
+      <button onclick="showSection('qualities')">Qualities</button>
+      <button onclick="showSection('favourites')">Favourites</button>
+    </div>
+
+    <div id="about" class="section">
+      <h2>👧 About Tanushri</h2>
+      <ul>
+      <li>📍 Lives in: <strong>Delelu</strong></li>
+        <li>♌ Zodiac Sign: <strong>Leo</strong></li>
+        <li>💌 Old-school love believer</li>
+         </ul>
+    </div>
+
+    <div id="qualities" class="section hidden">
+      <h2>🌟 Her Qualities</h2>
+      <ul>
+        <li>🌸 Pure-hearted and kind</li>
+        <li>🎵 Loves music & cute things</li>
+        <li>🌟 Always in the spotlight</li>
+        <li>💬 Believes in *real love*</li>
+        <li>💃 stunning, gorgeous, elegant, radiant, breathtaking, exquisite, magnificent.</li>
+      </ul>
+    </div>
+
+    <div id="favourites" class="section hidden">
+      <h2>💖 Her Favourites</h2>
+      <ul>
+        <li>🍬 Favourite Sweet: <strong>Gulab Jamun</strong></li>
+        <li>📽️ Favourite Vibe: <em>Old School Romance</em></li>
+        <li>🎶 Favourite thing to do: To live in Delulu and Listening songs</li>
+        <li>🎬 Movie: <em>Wake Up Sid</em></li>
+        <li>💄 Style: Elegant, Classy & Cute</li>
+      </ul>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => section.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+  </script>
+<script>
+  const emojis = ["🎉", "✨", "🎂", "🎈", "💖", "🥳"];
+  setInterval(() => {
+    const emoji = document.createElement("div");
+    emoji.classList.add("emoji");
+    emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+    emoji.style.left = Math.random() * 100 + "vw";
+    emoji.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(emoji);
+    setTimeout(() => emoji.remove(), 6000);
+  }, 300);
+</script>
+<script>
+  for (let i = 0; i < 30; i++) {
+    const dot = document.createElement("div");
+    dot.classList.add("firework");
+    dot.style.top = Math.random() * 100 + "vh";
+    dot.style.left = Math.random() * 100 + "vw";
+    dot.style.backgroundColor = ["#f0f", "#ff0", "#0ff", "#fff"][i % 4];
+    dot.style.animationDelay = Math.random() * 2 + "s";
+    document.body.appendChild(dot);
+  }
+</script>
+
+</body>
+</html>
